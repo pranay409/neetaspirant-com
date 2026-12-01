@@ -180,6 +180,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
     3. At least 1 highlight-box div with a key tip or common mistake students make
     4. 1 cta-box div linking to https://neet.padhle.in — mention how Padhle's AIM720 mentors track weak chapters in this subject specifically. Price is Rs.30,000. Use "Explore AIM720 Mentorship →" as CTA text.
     5. Closing paragraph with a practical next-step for the student
+    6. After the closing paragraph, an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
 
     Rules:
     - Reference specific NCERT chapters by number/name where relevant
