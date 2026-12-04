@@ -13,6 +13,7 @@ NeetAspirant.com is an independent NEET preparation resource for students appear
 
 ## All Articles
 
+- [Enzyme Kinetics for NEET: Michaelis-Menten and Enzyme Inhibition](https://neetaspirant.com/enzyme-kinetics-for-neet-michaelis-menten-and-enzyme-inhibition.html): Master enzyme kinetics: Michaelis-Menten equation, Vmax, Km, and competitive/non-competitive inhibition with NCERT examples for NEET Biology success.
 - [Transpiration for NEET: Stomata, Cohesion and Water Transport Explained](https://neetaspirant.com/transpiration-for-neet-stomata-cohesion-and-water-transport-explained.html): Master transpiration, stomata mechanics, and cohesion-tension theory for NEET. NCERT-aligned explanations with high-yield exam patterns and common mistakes.
 - [Nutrition in Plants for NEET: Macronutrients, Micronutrients and Deficiency](https://neetaspirant.com/nutrition-in-plants-for-neet-macronutrients-micronutrients-and-deficie.html): Master plant nutrition for NEET: Essential macronutrients (N, P, K), micronutrients, mineral deficiency symptoms & NCERT-based exam patterns explained.
 - [Immunity and the Immune System for NEET: Innate vs Adaptive Defense](https://neetaspirant.com/immunity-and-the-immune-system-for-neet-innate-vs-adaptive-defense.html): Master innate and adaptive immunity for NEET Biology. Learn immune cells, antibodies, lymphocytes with NCERT-aligned explanations and exam patterns.
