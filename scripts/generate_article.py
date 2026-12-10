@@ -181,6 +181,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
     4. 1 cta-box div linking to https://neet.padhle.in — mention how Padhle's AIM720 mentors track weak chapters in this subject specifically. Price is Rs.30,000. Use "Explore AIM720 Mentorship →" as CTA text.
     5. Closing paragraph with a practical next-step for the student
     6. After the closing paragraph, an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
+    7. Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text
 
     Rules:
     - Reference specific NCERT chapters by number/name where relevant
