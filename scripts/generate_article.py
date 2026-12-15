@@ -184,7 +184,8 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
     7. Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text
 
     Rules:
-    - Reference specific NCERT chapters by number/name where relevant
+    - Refer to NCERT chapters by name, not number (the numbers changed in the current books). Re-check every reaction mechanism, formula and definition before writing it
+    - NEET UG is 180 MCQs, 720 marks (Biology 90, Physics 45, Chemistry 45). Do not invent how many questions or marks a chapter carries, and never promise guaranteed marks or claim that students got results through any coaching
     - Mention actual question counts or marks weightage where known
     - No filler sentences — every sentence should give the student something useful
     - Write as if a NEET topper is explaining to a struggling student
