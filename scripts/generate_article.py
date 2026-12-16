@@ -185,8 +185,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
 
     Rules:
     - Refer to NCERT chapters by name, not number (the numbers changed in the current books). Re-check every reaction mechanism, formula and definition before writing it
-    - NEET UG is 180 MCQs, 720 marks (Biology 90, Physics 45, Chemistry 45). Do not invent how many questions or marks a chapter carries, and never promise guaranteed marks or claim that students got results through any coaching
-    - Mention actual question counts or marks weightage where known
+    - NEET UG is 180 MCQs, 720 marks (Biology 90, Physics 45, Chemistry 45). The paper is 180 minutes long, so one minute per question on average, and calculators are not allowed. Name NCERT chapters, never number them (the numbers changed). Where NCERT gives a figure, use it (e.g. net 38 ATP per glucose) and mention newer estimates only as extra. Equal marks are separated by the NTA tie-break: Biology, then Chemistry, then Physics, then a lower proportion of wrong answers, and finally a random process (2026 bulletin). Do not claim experience or analysis you do not have (no 'after analysing years of papers', 'hundreds of students', 'tested every year'). Do not invent how many questions or marks a chapter carries, and never promise guaranteed marks or claim that students got results through any coaching
     - No filler sentences — every sentence should give the student something useful
     - Write as if a NEET topper is explaining to a struggling student
   </div>
