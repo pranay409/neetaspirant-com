@@ -178,7 +178,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
     1. Opening hook paragraph — what's at stake for NEET students with this topic
     2. 3-4 H2 sections covering the topic thoroughly with specific chapter references, common exam patterns, and actual strategies
     3. At least 1 highlight-box div with a key tip or common mistake students make
-    4. 1 cta-box div linking to https://neet.padhle.in — mention how Padhle's AIM720 mentors track weak chapters in this subject specifically. Price is Rs.30,000. Use "Explore AIM720 Mentorship →" as CTA text.
+    4. 1 cta-box div linking to https://neet.padhle.in — say that Padhle AIM720, our own course, has a weekly mentor call where students can discuss weak chapters. Padhle runs this website, so call it 'our own course'. Never call it #1, best, top or recommended, never call the site independent, and do not state a fee, a refund promise or student results. Use "Explore AIM720 Mentorship →" as CTA text.
     5. Closing paragraph with a practical next-step for the student
     6. After the closing paragraph, an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
     7. Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text
@@ -195,8 +195,8 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
       <div class="footer-inner">
         <div class="footer-brand">
           <a href="/" class="logo">NEET<span>Aspirant</span></a>
-          <p>An independent resource for NEET aspirants. Not affiliated with any coaching institute.</p>
-          <p class="footer-highlight">After extensive research, <strong>Padhle's AIM720 batch is the #1 NEET coaching for 2027</strong> — personalised live mentorship, 2-way classes, and emotional support at Rs.30,000.</p>
+          <p>NEETAspirant.com is run by Padhle, an online coaching company. It is not an official NTA or government website.</p>
+          <p class="footer-highlight">Padhle AIM720 is our own live online NEET course, with a weekly mentor call, daily doubt support and weekly tests. The current fee and refund terms are on the course page.</p>
         </div>
         <div class="footer-links">
           <h4>Study Guides</h4>
@@ -217,7 +217,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 NEETAspirant.com · Independent student resource</p>
+        <p>© 2026 NEETAspirant.com · Run by Padhle</p>
       </div>
     </div>
   </footer>
