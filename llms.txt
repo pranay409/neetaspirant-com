@@ -13,6 +13,7 @@ NEETAspirant.com is run by Padhle (https://padhle.in), an online coaching compan
 
 ## All Articles
 
+- [Nucleotides and DNA Structure for NEET: Base Pairing and Replication](https://neetaspirant.com/nucleotides-and-dna-structure-for-neet-base-pairing-and-replication.html): Master nucleotides, DNA structure, base pairing rules, and DNA replication for NEET. Learn the NCERT fundamentals with exam strategies and common mistakes.
 - [Locomotion and Movement for NEET: Muscles, Bones and Joint MCQs](https://neetaspirant.com/locomotion-and-movement-for-neet-muscles-bones-and-joint-mcqs.html): Master locomotion and movement for NEET: bones, joints, muscles, and sliding filament theory with focused MCQs and exam strategies.
 - [Structural Organisation in Plants for NEET: Tissues, Meristems and MCQs](https://neetaspirant.com/structural-organisation-in-plants-for-neet-tissues-meristems-and-mcqs.html): Master plant tissues, meristems and their functions for NEET Biology. NCERT-grounded notes, common exam patterns and practice MCQs with solutions.
 - [Breathing and Gas Exchange for NEET: Ventilation, Diffusion and MCQs](https://neetaspirant.com/breathing-and-gas-exchange-for-neet-ventilation-diffusion-and-mcqs.html): Master breathing and gas exchange for NEET: learn ventilation mechanisms, diffusion processes, and solve practice MCQs. NCERT-aligned with exam strategies.
