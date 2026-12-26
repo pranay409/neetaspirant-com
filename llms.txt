@@ -13,6 +13,7 @@ NEETAspirant.com is run by Padhle (https://padhle.in), an online coaching compan
 
 ## All Articles
 
+- [Genetic Variation and Evolution for NEET: Mutation, Selection and Speciation](https://neetaspirant.com/genetic-variation-and-evolution-for-neet-mutation-selection-and-specia.html): Master genetic variation, mutation, natural selection, and speciation for NEET Biology. Learn NCERT concepts, common exam patterns, and solve questions in 60 seconds.
 - [Amines, Amides and Nitriles for NEET: Basicity, Reactions and MCQ Patterns](https://neetaspirant.com/nitrogen-and-sulfur-compounds-for-neet-amides-nitriles-and-mcq-pattern.html): Amines, amides and nitriles for NEET Chemistry: the NCERT basicity orders in water, key reactions, and the MCQ traps students fall for.
 - [Biomolecules for NEET: Nucleotides, DNA and RNA Structure Explained](https://neetaspirant.com/biomolecules-for-neet-nucleotides-dna-and-rna-structure-explained.html): Master nucleotides, DNA and RNA structure for NEET. Learn base pairing, double helix, replication and transcription with NCERT-aligned exam strategies.
 - [Nucleotides and DNA Structure for NEET: Base Pairing and Replication](https://neetaspirant.com/nucleotides-and-dna-structure-for-neet-base-pairing-and-replication.html): Master nucleotides, DNA structure, base pairing rules, and DNA replication for NEET. Learn the NCERT fundamentals with exam strategies and common mistakes.
