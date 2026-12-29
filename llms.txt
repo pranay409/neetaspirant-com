@@ -13,6 +13,7 @@ NEETAspirant.com is run by Padhle (https://padhle.in), an online coaching compan
 
 ## All Articles
 
+- [Nucleotides and Nucleic Acids for NEET: Base Pairing, Replication and MCQs](https://neetaspirant.com/nucleotides-and-nucleic-acids-for-neet-base-pairing-replication-and-mc.html): Master nucleotides, DNA base pairing, and replication for NEET Biology. Learn Chargaff's rules, Watson-Crick model, and semi-conservative replication with key concepts.
 - [Excretion and Osmoregulation for NEET: Kidney, Urine and MCQs](https://neetaspirant.com/excretion-and-osmoregulation-for-neet-kidney-urine-and-mcqs.html): Master excretion and osmoregulation for NEET. Learn kidney structure, urine formation, ADH, and dialysis with MCQs and exam strategies.
 - [Stomach and Small Intestine for NEET: Gastric Juice, Peristalsis and MCQs](https://neetaspirant.com/stomach-and-small-intestine-for-neet-gastric-juice-peristalsis-and-mcq.html): Master stomach and small intestine digestion for NEET: gastric juice composition, peristalsis mechanism, absorption, and 15+ practice MCQs with solutions.
 - [Structural Organisation in Animals for NEET: Epithelial, Connective and Muscle Tissues](https://neetaspirant.com/structural-organisation-in-animals-for-neet-epithelial-connective-and.html): Master animal tissues for NEET: epithelial, connective, and muscle tissues explained with NCERT examples, exam patterns, and study strategies.
